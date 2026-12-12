@@ -1,0 +1,72 @@
+header {
+    background-color: #151314;
+    color: #eae2d6 ;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h3 a {
+    color: #eae2d6;
+    text-decoration: none;
+}
+
+nav {
+  background-color: #151314;
+}
+
+nav ul {
+    
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+
+}
+
+nav a {
+    color: #eae2d6 ;
+    text-decoration: none;
+}
+
+.cover-image {
+    width: 100%;
+    max-height: 50vh;
+    object-fit: cover;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero h1 {
+    color: #eae2d6;
+    position: absolute;
+    right: 5%;
+    top: 50%;
+}
+
+body {
+    background-color: #eae2d6;
+    font-family: "Helvetica, Apple SF";
+
+}
+
+.home-links a {
+    color: #151314;
+    text-decoration: none;
+}
+
+footer {
+    background-color: #151314;
+    color: #eae2d6;
+
+    display: flex;
+    align-items: center;
+}
+
+.prenoms {
+    display: flex;
+    flex: 1;
+    justify-content: space-around;
+}
