@@ -1,19 +1,59 @@
 /* VERSION ORDINATEUR */
+
 .hamburger {
     display: none;
 }
 
-nav {
-    display: block;
+
+.header-nav {
+    display: flex;
+    align-items: center;
 }
 
+
+header {
+    flex: 0 0 auto;
+}
+
+
+nav {
+    display: block;
+    flex: 1;
+}
+
+
+nav ul {
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+
 /* VERSION TÉLÉPHONE */
-@media screen and (max-width: 600px) { 
+
+@media screen and (max-width: 600px) {
+
+    
+    .header-nav {
+        display: block;
+    }
+
+   
+    nav ul {
+        flex-direction: column;
+    }
+
+    
     .hamburger {
         display: block;
     }
 
+    
     nav {
         display: none;
     }
-}
+
+    
+    #menu:checked ~ nav {
+        display: block;
+    }
+}/* si besoin de comprendre video Grafikart*/

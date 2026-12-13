@@ -1,33 +1,65 @@
-header {
+html {
+    min-height: 100%;
+} /*pour respecter la hauteur de l'écran*/
+
+.header-nav {
     background-color: #151314;
     color: #eae2d6 ;
+    padding: 16px;
 
+
+}
+
+.header-nav a {
+    color: #eae2d6;
+    text-decoration: none;
+
+}
+
+header {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
 header h3 a {
-    color: #eae2d6;
-    text-decoration: none;
+    font-size: 21px;
+    font-weight: bold;
+    font-style: italic;
 }
 
-nav {
-  background-color: #151314;
+/* On cache la checkbox donc la case */
+
+#menu {
+    display: none;
 }
+
+/* Menu fermé par défaut */
+nav {
+    display: none;
+}
+
+/* Menu ouvert lorsque la checkbox est cochée donc la case */
+#menu:checked ~ nav {
+    display: block;
+} /* Si besoin de comprendre video Grafikart*/
+
+nav {
+    display: none;
+}
+
+
 
 nav ul {
     
     list-style: none;
     display: flex;
-    flex-direction: column;
+     margin: 0;
+    padding: 0;
+    gap: 16px;
 
 }
 
-nav a {
-    color: #eae2d6 ;
-    text-decoration: none;
-}
 
 .cover-image {
     width: 100%;
@@ -37,9 +69,13 @@ nav a {
 
 .hero {
     position: relative;
+
+    
 }
 
 .hero h1 {
+    font-size: 32px;
+    font-weight: bold;
     color: #eae2d6;
     position: absolute;
     right: 5%;
@@ -48,22 +84,31 @@ nav a {
 
 body {
     background-color: #eae2d6;
-    font-family: "Helvetica, Apple SF";
+    font-family: Helvetica, "Apple SF";
+    font-size: 21px;
+    margin: 0;
 
 }
 
 .home-links a {
+
+    font-size: 32px;
+    font-weight: bold;
     color: #151314;
     text-decoration: none;
+    padding: 16px;
 }
 
 footer {
     background-color: #151314;
     color: #eae2d6;
 
+    padding: 16px;
     display: flex;
     align-items: center;
 }
+
+
 
 .prenoms {
     display: flex;
