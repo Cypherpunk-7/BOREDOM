@@ -44,11 +44,11 @@ nav {
     display: block;
 } /* Si besoin de comprendre video Grafikart*/
 
-nav {
-    display: none;
+
+.hamburger {
+    display: block;
+    cursor: pointer;
 }
-
-
 
 nav ul {
     
