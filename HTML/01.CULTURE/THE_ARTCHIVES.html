@@ -8,22 +8,30 @@
 
     <title>THE ARTCHIVES</title>
 
-    <link rel="stylesheet" type="text/css" href="style1.css" media="screen" />
-    <link rel="stylesheet" type="text/css" href="style1_print.css" media="print" />
-    <link rel="stylesheet" type="text/css" href="style.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="../../style1.css" media="all" />
+    <link rel="stylesheet" type="text/css" href="../../style.css" media="screen" />
+    <link rel="stylesheet" type="text/css" href="../../style1_print.css" media="print" />
 
   </head>
 
-  <body>
+   <body>
 
-    <header>
-      <!-- LOGO en italic-->
-      <h3><em><a href="../../index.html">BOREDOM.</a></em></h3>
-    </header>
+    <div class = "header-nav">
 
-    <section class="hamburger" id="hamburger">
-      ☰
+      <input type="checkbox" id="menu">
+
+    <section>
+      <header>
+
+        <!-- LOGO en italic-->
+        <h3><em><a href="../../index.html">BOREDOM.</a></em></h3>
+
+
+        <label for="menu" class="hamburger">☰</label>
+
+      </header>
     </section>
+
 
     <nav>
       <ul>
@@ -34,6 +42,7 @@
         <li><a href="../../HTML/04.xmas.html">XMAS</a></li>
       </ul>
     </nav>
+  </div>
 
     <article class="">
       <!--IMAGE COUVERTURE L’École d’Athènes-->
@@ -120,8 +129,10 @@
         <p>MADE BY</p>
       </div>
 
-      <div>
-        <p>Zina Noémy Soraya</p>
+      <div class="prenoms">
+      <p>Zina</p>
+      <p>Noémy</p>
+      <p>Soraya</p>
       </div>
 
     </footer>
