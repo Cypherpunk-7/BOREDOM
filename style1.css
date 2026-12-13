@@ -99,10 +99,6 @@ body {
     padding: 16px;
 }
 
-..home-links a:hover {
-    color: #760916;
-}
-
 footer {
     background-color: #151314;
     color: #eae2d6;
@@ -118,4 +114,11 @@ footer {
     display: flex;
     flex: 1;
     justify-content: space-around;
+}
+
+
+/* liens decorations */
+.header-nav a:hover,
+.home-links a:hover {
+    color: #760916;
 }
