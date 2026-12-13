@@ -68,9 +68,7 @@ nav ul {
 }
 
 .hero {
-    position: relative;
-
-    
+    position: relative;  
 }
 
 .hero h1 {
@@ -130,6 +128,18 @@ footer {
 .home-links a:hover {
     color: #760916;
 }
+
+/* Page 01.culture.html */
+
+.culture-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
 
 /* page VINYLS */
 .artist {
