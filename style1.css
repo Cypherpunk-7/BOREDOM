@@ -99,6 +99,14 @@ body {
     padding: 16px;
 }
 
+.page-link {
+    font-size: 32px;
+    font-weight: bold;
+    color: #151314;
+    text-decoration: none;
+    padding: 16px;
+}
+
 footer {
     background-color: #151314;
     color: #eae2d6;
@@ -121,4 +129,12 @@ footer {
 .header-nav a:hover,
 .home-links a:hover {
     color: #760916;
+}
+
+h1, h2, h3 {
+    font-family: "Apple SF", Helvetica;
+    font-weight: bold;
+    color: #151314;
+    padding: 16px;
+
 }
