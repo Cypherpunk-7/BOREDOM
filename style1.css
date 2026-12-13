@@ -131,6 +131,15 @@ footer {
     color: #760916;
 }
 
+/* page VINYLS */
+.artist {
+    border: 1px solid #151314;
+    padding: 24px;
+    margin: 30px auto;
+    max-width: 850px;
+    background-color: #eae2d6;
+}
+
 h1, h2, h3 {
     font-family: "Apple SF", Helvetica;
     font-weight: bold;
