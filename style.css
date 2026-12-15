@@ -4,4 +4,21 @@
     nav ul {
         flex-direction: column;
     }
+
+    .activities-cards {
+        width: 100%;
+        box-sizing: border-box;
+        align-items: center;
+        min-height: 0;
+    }
+
+    /* grafikart*/
+    .activities-cards > div {
+        width: 80%;
+        box-sizing: border-box;
+        margin: 8px 0;
+        padding: 24px;
+        align-items: center
+    }
+
 }

@@ -107,6 +107,14 @@ body {
     padding: 16px;
 }
 
+.page-link h2 {
+    margin-bottom: 0;
+}
+
+.page-link p {
+    margin-top: 0;
+}
+
 footer {
     background-color: #151314;
     color: #eae2d6;
@@ -137,4 +145,62 @@ h1, h2, h3 {
     color: #151314;
     padding: 16px;
 
+}
+
+a:hover h1,
+a:hover h2,
+h2 a:hover {
+    color: #760916;
+}
+
+a {
+    text-decoration: none;
+
+}
+
+
+.intro-gnothi {
+    padding: 16px;
+}
+
+.activities-vertical {
+    display: flex;
+    align-items: center;}
+
+.activities-vertical h1 {
+ /* MDN explication */
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    
+}
+
+.activities-cards {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    color: #eae2d6;
+
+}
+
+.activities-cards > div {
+    background-image: url("../IMG/img_cover.jpg");
+    background-size: cover;
+    background-position: center;
+
+
+    padding: 32px;
+    margin: 16px;
+    border-radius: 12px;
+    color: #eae2d6;
+
+}
+
+.activities-cards .page-link {
+    color: #eae2d6;
+}
+
+.activities-cards .page-link:hover {
+    color: #760916;
 }
