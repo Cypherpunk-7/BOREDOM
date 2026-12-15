@@ -21,10 +21,12 @@
         align-items: center;
     }
 
+    /*mdn explication et grafikart*/
     .gamer-page iframe {
     width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 9;
+    height: 70vw;
+     min-height: 250px;
+    border: none;
     display: block;
 }
 
