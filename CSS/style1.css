@@ -224,3 +224,7 @@ a {
 .activities-cards .page-link:hover {
     color: #760916;
 }
+
+p {
+    margin: 16px;
+}
