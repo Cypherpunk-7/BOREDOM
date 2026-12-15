@@ -68,9 +68,7 @@ nav ul {
 }
 
 .hero {
-    position: relative;
-
-    
+    position: relative;  
 }
 
 .hero h1 {
@@ -139,6 +137,27 @@ footer {
     color: #760916;
 }
 
+/* Page 01.culture.html */
+
+.culture-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* page VINYLS */
+.artist {
+    border: 1px solid #151314;
+    padding: 24px;
+    margin: 30px auto;
+    max-width: 850px;
+    background-color: #eae2d6;
+}
+
 h1, h2, h3 {
     font-family: "Apple SF", Helvetica;
     font-weight: bold;
@@ -146,6 +165,7 @@ h1, h2, h3 {
     padding: 16px;
 
 }
+
 
 a:hover h1,
 a:hover h2,
