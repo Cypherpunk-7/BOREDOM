@@ -1,1 +1,9 @@
-
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Calibri, Arial, sans-serif;
+    font-size: 11pt;
+    margin: 0;
+    line-height: 1.4;
+  }
