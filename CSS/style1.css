@@ -551,3 +551,32 @@ body {
   background-color: #591c1c;
   color: #f4efe6;
 }
+
+
+.timeline-box {
+  background-color: #f4efe6;
+  border: 1px solid #9e9689;
+  border-left: 5px solid #591c1c;
+  border-radius: 6px;
+  padding: 20px;
+  max-width: 900px;
+  margin: 25px auto;
+}
+
+.timeline-box details {
+  margin-top: 12px;
+}
+
+.timeline-box summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #591c1c;
+}
+
+.timeline-box details[open] {
+  background-color: #ffffff;
+  border: 1px solid #d5cfc4;
+  border-radius: 5px;
+  padding: 15px;
+  margin-top: 10px;
+}
