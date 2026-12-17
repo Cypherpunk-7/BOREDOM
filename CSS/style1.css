@@ -1,10 +1,12 @@
 html {
     min-height: 100%;
-} /*pour respecter la hauteur de l'écran*/
+}
+
+/*pour respecter la hauteur de l'écran*/
 
 .header-nav {
     background-color: #151314;
-    color: #eae2d6 ;
+    color: #eae2d6;
     padding: 16px;
 
 
@@ -40,9 +42,11 @@ nav {
 }
 
 /* Menu ouvert lorsque la checkbox est cochée donc la case */
-#menu:checked ~ nav {
+#menu:checked~nav {
     display: block;
-} /* Si besoin de comprendre video Grafikart*/
+}
+
+/* Si besoin de comprendre video Grafikart*/
 
 
 .hamburger {
@@ -51,10 +55,10 @@ nav {
 }
 
 nav ul {
-    
+
     list-style: none;
     display: flex;
-     margin: 0;
+    margin: 0;
     padding: 0;
     gap: 16px;
 
@@ -68,7 +72,7 @@ nav ul {
 }
 
 .hero {
-    position: relative;  
+    position: relative;
 }
 
 .hero h1 {
@@ -148,7 +152,9 @@ footer {
     background-color: #eae2d6;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-family: "Apple SF", Helvetica;
     font-weight: bold;
     color: #151314;
@@ -175,13 +181,14 @@ a {
 
 .activities-vertical {
     display: flex;
-    align-items: center;}
+    align-items: center;
+}
 
 .activities-vertical h1 {
- /* MDN explication */
+    /* MDN explication */
     writing-mode: vertical-rl;
     transform: rotate(180deg);
-    
+
 }
 
 .activities-cards {
@@ -194,11 +201,10 @@ a {
 
 }
 
-.activities-cards > div,
- .culture-cards > a
- {
+.activities-cards>div,
+.culture-cards>a {
     display: block;
-    
+
     background-image: url("https://cypherpunk-7.github.io/BOREDOM/IMG/img_cover.jpg");
     background-size: cover;
     background-position: center;
@@ -210,16 +216,16 @@ a {
 
 }
 
-.culture-cards > a h2 {
+.culture-cards>a h2 {
     color: #eae2d6;
 }
 
-.culture-cards > a p {
+.culture-cards>a p {
     color: #eae2d6;
 }
 
-.culture-cards > a:hover h2,
-.culture-cards > a:hover p {
+.culture-cards>a:hover h2,
+.culture-cards>a:hover p {
     color: #151314;
 }
 
@@ -235,18 +241,19 @@ p {
     margin: 16px;
 }
 
-html, body {
+html,
+body {
     max-width: 100%;
     overflow-x: hidden;
 }
 
-.Xmas-cards > a {
+.Xmas-cards>a {
     display: block;
     margin: 16px;
     text-decoration: none;
 }
 
-.Xmas-cards > a > div {
+.Xmas-cards>a>div {
     display: block;
     background-image: url("https://cypherpunk-7.github.io/BOREDOM/IMG/img_cover.jpg");
     background-size: cover;
@@ -255,12 +262,13 @@ html, body {
     border-radius: 12px;
 }
 
-.Xmas-cards > a h1 {
+.Xmas-cards>a h1 {
     color: #151314;
 }
 
-.Xmas-cards > a:hover h1 {
-    color: #151314;;
+.Xmas-cards>a:hover h1 {
+    color: #151314;
+    ;
 }
 
 .podcast-section {
@@ -313,4 +321,133 @@ html, body {
 .podcast-card .host {
     font-style: italic;
     font-size: 15px;
+}
+
+.evenement-item {
+    border: 1px solid #151314;
+    border-radius: 12px;
+    margin: 20px;
+}
+
+.evenement-item summary {
+    padding: 20px;
+    cursor: pointer;
+}
+
+/* mdn explication */
+.evenement-contenu {
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.evenement-contenu p {
+    /* mdn explication (hauteur pour la ligne) */
+    line-height: 1.5;
+    color: #eae2d6;
+}
+
+/* Trouver l'idée sur forum de dev et code*/
+.evenement-item {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.evenement-item:hover {
+    border-color: #760916;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* fin*/
+
+.evenement-contenu {
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #760916;
+}
+
+
+/* Recopiage de la page d'avant*/
+.recipes-section {
+    padding: 16px;
+}
+
+.recipe-item {
+    border: 1px solid #151314;
+    border-radius: 12px;
+    margin: 20px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recipe-item:hover {
+    border-color: #760916;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.recipe-item h2 {
+    margin-top: 0;
+}
+
+.recipe-content {
+    background-color: #760916;
+    color: #eae2d6;
+    padding: 20px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.recipe-content p {
+    color: #eae2d6;
+    line-height: 1.5;
+}
+
+/* PAGE SPORTS */
+
+.sport-item {
+    border: 1px solid #151314;
+    border-radius: 12px;
+    margin: 20px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sport-item summary {
+    padding: 20px;
+    cursor: pointer;
+}
+
+.sport-item summary h2 {
+    margin: 0;
+}
+
+.sport-content {
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: #760916;
+    color: #eae2d6;
+    border-radius: 0 0 12px 12px;
+}
+
+.sport-content p,
+.sport-content li {
+    color: #eae2d6;
+    line-height: 1.5;
+}
+
+.sport-item:hover {
+    border-color: #760916;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.challenge-box {
+    border: 1px solid #eae2d6;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 20px;
+}
+
+/* Supprimer le triangle devant les summary trouver sur forum */
+.sport-item summary {
+    list-style: none;
+}
+
+.sport-item summary::-webkit-details-marker {
+    display: none;
 }

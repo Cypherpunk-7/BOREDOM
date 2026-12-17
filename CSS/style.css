@@ -21,7 +21,7 @@
         align-items: center;
     }
 
-    /*mdn explication et grafikart*/
+    /*mdn explication, forum et grafikart*/
     .gamer-page iframe {
     width: 100%;
     height: 70vw;
@@ -39,6 +39,18 @@
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
+}
+
+.sport-item {
+    margin: 12px ;
+}
+
+.sport-item summary {
+    padding: 16px;
+}
+
+.sport-content {
+    padding: 16px;
 }
 
 }
