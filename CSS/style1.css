@@ -199,7 +199,7 @@ a {
  {
     display: block;
     
-    background-image: url("../IMG/img_cover.jpg");
+    background-image: url("https://cypherpunk-7.github.io/BOREDOM/IMG/img_cover.jpg");
     background-size: cover;
     background-position: center;
 
@@ -220,7 +220,7 @@ a {
 
 .culture-cards > a:hover h2,
 .culture-cards > a:hover p {
-    color: #760916;
+    color: #151314;
 }
 
 .activities-cards .page-link {
@@ -228,7 +228,7 @@ a {
 }
 
 .activities-cards .page-link:hover {
-    color: #760916;
+    color: #151314;
 }
 
 p {
@@ -248,7 +248,7 @@ html, body {
 
 .Xmas-cards > a > div {
     display: block;
-    background-image: url("../IMG/img_cover.jpg");
+    background-image: url("https://cypherpunk-7.github.io/BOREDOM/IMG/img_cover.jpg");
     background-size: cover;
     background-position: center;
     padding: 32px;
@@ -256,11 +256,11 @@ html, body {
 }
 
 .Xmas-cards > a h1 {
-    color: #eae2d6;
+    color: #151314;
 }
 
 .Xmas-cards > a:hover h1 {
-    color: #760916;
+    color: #151314;;
 }
 
 .podcast-section {
@@ -303,7 +303,7 @@ html, body {
 }
 
 .podcast-card a:hover h4 {
-    color: #760916;
+    color: #151314;
 }
 
 .podcast-card p {
