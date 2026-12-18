@@ -569,13 +569,6 @@ body {
   line-height: 1.5;
 }
 
-/* Passage en 1 seule colonne sur téléphone / petit écran */
-@media (max-width: 768px) {
-  .library-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
 .thinker-section {
   max-width: 1100px;
   margin: 40px auto;
@@ -643,3 +636,16 @@ body {
   padding: 15px;
   margin-top: 10px;
 }
+
+body {
+    font-size: 17px;
+  }
+
+  .evenement-item {
+    margin: 12px;
+  }
+
+  .evenement-item summary,
+  .evenement-contenu {
+    padding: 16px;
+  }
