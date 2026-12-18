@@ -649,3 +649,13 @@ body {
   .evenement-contenu {
     padding: 16px;
   }
+
+
+.library-grid > footer {
+  grid-column: 1 / -1;
+  width: calc(100% + 40px);
+  margin-left: -20px;
+  margin-right: -20px;
+  margin-bottom: -20px;
+  box-sizing: border-box;
+}
