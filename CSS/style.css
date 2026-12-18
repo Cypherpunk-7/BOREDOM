@@ -53,4 +53,17 @@
     padding: 16px;
 }
 
+.Archive-item {
+    margin: 12px 0;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.Archive-content {
+    padding: 16px;
+}
+
+.Archive-summary {
+    padding: 14px;
+}
 }

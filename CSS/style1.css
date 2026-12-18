@@ -443,11 +443,75 @@ body {
     margin-top: 20px;
 }
 
-/* Supprimer le triangle devant les summary trouver sur forum */
+/* Supprimer le triangle devant les summary trouver sur forum probleme CSS avec les triangle donc j'enleve */
 .sport-item summary {
     list-style: none;
 }
 
 .sport-item summary::-webkit-details-marker {
     display: none;
+}
+
+/* Copier, coller et forum*/
+
+.Archive-item {
+    border: 1px solid #151314;
+    border-radius: 12px;
+    margin: 20px;
+    padding: 20px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Archive-item img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.Archive-item h4 {
+    color: #151314;
+    margin-bottom: 8px;
+}
+
+.Archive-item > p {
+    color: #151314;
+}
+
+.Archive-details {
+    margin-top: 20px;
+}
+
+.Archive-summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 12px;
+    background-color: #151314;
+    color: #eae2d6;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.Archive-summary::-webkit-details-marker {
+    display: none;
+}
+
+.Archive-content {
+    box-sizing: border-box;
+    padding: 20px;
+    margin-top: 12px;
+    background-color: #760916;
+    color: #eae2d6;
+    border-radius: 8px;
+}
+
+.Archive-content p {
+    color: #eae2d6;
+    line-height: 1.5;
+}
+
+.Archive-item:hover {
+    border-color: #760916;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
