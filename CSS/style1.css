@@ -452,8 +452,8 @@ body {
     display: none;
 }
 
-/* Copier, coller et forum*/
 
+/* Copier, coller et forum*/
 .Archive-item {
     border: 1px solid #151314;
     border-radius: 12px;
@@ -514,4 +514,132 @@ body {
 .Archive-item:hover {
     border-color: #760916;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Grille à 2 colonnes pour les livres */
+.library-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  align-items: start; /* Évite que la carte voisine s'étire quand on en ouvre une */
+}
+
+/* Style de chaque carte livre (même ambiance que Sports et Recettes) */
+.library-grid article {
+  background-color: #f4efe6;
+  border: 1px solid #9e9689;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+/* Nom de l'auteur */
+.library-grid article > div > p {
+  margin-bottom: 15px;
+  font-style: italic;
+  color: #555;
+}
+
+/* Bouton dépliant "L'histoire derrière le titre" */
+.library-grid details summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #591c1c;
+}
+
+/* Encadré bordeaux quand le résumé est ouvert (comme sur Recettes/Sports) */
+.library-grid details[open] {
+  background-color: #591c1c;
+  color: #f4efe6;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.library-grid details[open] summary {
+  color: #f4efe6;
+  border-radius: 5px;
+  margin-top : 10px;
+}
+
+.library-grid details[open] p {
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+/* Passage en 1 seule colonne sur téléphone / petit écran */
+@media (max-width: 768px) {
+  .library-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.thinker-section {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.quiz-list {
+  list-style-position: inside;
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.quiz-list li {
+  background-color: #f4efe6;
+  border: 1px solid #9e9689;
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.culture-g a {
+  text-decoration: none;
+  color: #1f1f1f;
+}
+
+.culture-g article {
+  background-color: #f4efe6;
+  border: 1px solid #9e9689;
+  border-radius: 6px;
+  padding: 15px 20px;
+  margin-top: 12px;
+}
+
+.culture-g article:hover {
+  background-color: #591c1c;
+  color: #f4efe6;
+}
+
+
+.timeline-box {
+  background-color: #f4efe6;
+  border: 1px solid #9e9689;
+  border-left: 5px solid #591c1c;
+  border-radius: 6px;
+  padding: 20px;
+  max-width: 900px;
+  margin: 25px auto;
+}
+
+.timeline-box details {
+  margin-top: 12px;
+}
+
+.timeline-box summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #591c1c;
+}
+
+.timeline-box details[open] {
+  background-color: #ffffff;
+  border: 1px solid #d5cfc4;
+  border-radius: 5px;
+  padding: 15px;
+  margin-top: 10px;
 }
